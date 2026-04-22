@@ -21,6 +21,8 @@ This document builds a different starting point: constraints embedded in system 
 7. Audit Surface — logging requirements for inspectable, recoverable systems
 8. Multi-Agent Constraint Architecture — how constraints propagate (and fail) across agent networks
 
+**[notebooks/constraint_architecture_walkthrough.ipynb](notebooks/constraint_architecture_walkthrough.ipynb)** — An executable walkthrough of hard, soft, audit, and fallback gates using a minimal inbox-assistant demo.
+
 ---
 
 ## Core distinctions
